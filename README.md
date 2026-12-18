@@ -2,8 +2,11 @@
 
 Sitio simple en HTML + CSS + JS con experiencia de scroll continuo:
 
-- Home
-- Nosotros
+- Inicio (hero con vista previa interactiva)
+- Soluciones
+- Calculadora de ahorro
+- Casos reales
+- Nosotros / Cómo trabajamos
 - Valores
 - Contacto
 
@@ -19,11 +22,11 @@ Contacto exclusivo por WhatsApp con mensaje precargado.
 
 Actualiza los enlaces en `index.html`:
 
-- `https://wa.me/5490000000000`
+- `https://wa.me/5492664965180`
 
 Mensaje precargado actual:
 
-- `hola, me interesan sus servicios`
+- `Hola. Me interesan sus servicios.`
 
 ## Prueba local
 
