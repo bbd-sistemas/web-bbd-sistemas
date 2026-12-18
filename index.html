@@ -75,37 +75,133 @@
     <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
   </svg>
 
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="Sistemas BBD - inicio">
-      <img class="brand-logo" src="img/LogoBBD.png" alt="Logo Sistemas BBD" />
-      <span class="brand-text">Sistemas BBD</span>
-    </a>
-    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">Menú</button>
-    <nav id="mainNav" class="main-nav">
-      <a href="#home">Home</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#valores">Valores</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Sistemas BBD - inicio">
+        <img class="brand-logo" src="img/LogoBBD.png" alt="" width="36" height="36" />
+        <span class="brand-text">Sistemas BBD</span>
+      </a>
+
+      <nav id="mainNav" class="main-nav" aria-label="Navegación principal">
+        <a href="#soluciones">Soluciones</a>
+        <a href="#ahorro">Calculadora</a>
+        <a href="#casos">Casos reales</a>
+        <a href="#proceso">Cómo trabajamos</a>
+        <a href="#valores">Valores</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="#contacto">Hablemos</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+          <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section id="home" class="section hero reveal">
-      <p class="kicker">Sistemas + IA para crecer en serio</p>
-      <h1>Automatizamos procesos para que tu empresa venda más y trabaje mejor.</h1>
-      <p class="lead">
-        Creamos sistemas informáticos a medida, bots de WhatsApp y flujos inteligentes con IA que ahorran tiempo,
-        reducen errores y mejoran la atención al cliente.
-      </p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="#contacto">Hablemos</a>
-        <a class="btn btn-ghost" href="https://wa.me/5492664965180?text=Hola.%20Me%20interesan%20sus%20servicios." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <main id="inicio">
+    <section class="section hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="badge badge-success caps"><span class="dot" aria-hidden="true"></span>Sistemas + IA para crecer en serio</span>
+        <h1 id="hero-title">Automatizamos procesos para que tu empresa venda más y trabaje mejor.</h1>
+        <p class="lead">
+          Creamos sistemas informáticos a medida, bots de WhatsApp y flujos inteligentes con IA que ahorran tiempo,
+          reducen errores y mejoran la atención al cliente.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://wa.me/5492664965180?text=Hola.%20Me%20interesan%20sus%20servicios." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>Escribinos por WhatsApp</a>
+          <a class="btn btn-ghost" href="#soluciones">Ver soluciones</a>
+        </div>
+        <ul class="stats" aria-label="Resultados">
+          <li><strong>+40%</strong><span>menos tareas manuales</span></li>
+          <li><strong>24/7</strong><span>atención automatizada</span></li>
+          <li><strong>100%</strong><span>soluciones a medida</span></li>
+        </ul>
       </div>
-      <ul class="stats" aria-label="Resultados">
-        <li><strong>+40%</strong><span>menos tareas manuales</span></li>
-        <li><strong>24/7</strong><span>atención automatizada</span></li>
-        <li><strong>100%</strong><span>soluciones personalizadas</span></li>
-      </ul>
+
+      <div class="hero-preview">
+        <div class="preview">
+          <div class="preview-head">
+            <span class="preview-status caps"><span class="dot dot-lg" aria-hidden="true"></span>Flujo en producción</span>
+            <span class="badge badge-accent">&lt; 4s resp.</span>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Vista previa de soluciones">
+            <button class="tab" type="button" role="tab" id="tab-bot" aria-controls="panel-bot" aria-selected="true">
+              <span class="label-full">Bot WhatsApp</span><span class="label-short">WhatsApp</span>
+            </button>
+            <button class="tab" type="button" role="tab" id="tab-crm" aria-controls="panel-crm" aria-selected="false" tabindex="-1">
+              <span class="label-full">Flujo CRM + IA</span><span class="label-short">CRM + IA</span>
+            </button>
+            <button class="tab" type="button" role="tab" id="tab-dash" aria-controls="panel-dash" aria-selected="false" tabindex="-1">
+              Dashboard
+            </button>
+          </div>
+
+          <div class="panels">
+          <div class="panel" id="panel-bot" role="tabpanel" aria-labelledby="tab-bot" tabindex="0">
+            <div class="msg">
+              <div class="msg-meta"><span>Lead entrante · 22:14</span><span>WhatsApp Business</span></div>
+              <p>"Hola, necesito presupuestar integración de stock con nuestra tienda y facturación."</p>
+            </div>
+            <div class="msg msg-bot">
+              <div class="msg-meta"><span>Asistente IA BBD · 22:14</span><span>3.2s</span></div>
+              <p>"¡Hola! Te ayudo con eso. ¿Qué plataforma de tienda usás hoy y cuántas sucursales manejan? Así te paso un rango real."</p>
+            </div>
+            <div class="mini-grid">
+              <div class="mini">
+                <svg class="icon text-success" aria-hidden="true"><use href="#i-check"></use></svg>
+                <div><strong>Lead calificado</strong><span>Guardado en CRM</span></div>
+              </div>
+              <div class="mini">
+                <svg class="icon text-tertiary" aria-hidden="true"><use href="#i-calendar"></use></svg>
+                <div><strong>Reunión agendada</strong><span>Jueves 10:30 hs</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel" id="panel-crm" role="tabpanel" aria-labelledby="tab-crm" tabindex="0" hidden>
+            <div class="step">
+              <div class="step-main">
+                <svg class="icon" aria-hidden="true"><use href="#i-hub"></use></svg>
+                <div><strong>1. Clasificación automática</strong><span>IA detecta rubro, urgencia y ticket estimado</span></div>
+              </div>
+              <span class="step-status">OK</span>
+            </div>
+            <div class="step">
+              <div class="step-main">
+                <svg class="icon" aria-hidden="true"><use href="#i-sync"></use></svg>
+                <div><strong>2. Sincronización con ERP / CRM</strong><span>Crea ficha, asigna vendedor y dispara seguimiento</span></div>
+              </div>
+              <span class="step-status">Sync</span>
+            </div>
+            <div class="step">
+              <div class="step-main">
+                <svg class="icon" aria-hidden="true"><use href="#i-bell"></use></svg>
+                <div><strong>3. Alerta de cierre al equipo</strong><span>Resumen listo para cotizar sin leer 40 mensajes</span></div>
+              </div>
+              <span class="step-status step-status--ready">Listo</span>
+            </div>
+          </div>
+
+          <div class="panel" id="panel-dash" role="tabpanel" aria-labelledby="tab-dash" tabindex="0" hidden>
+            <div class="kpis">
+              <div class="kpi"><span class="kpi-label">Leads / mes</span><strong>1.284</strong><span class="kpi-delta">+32% vs ant.</span></div>
+              <div class="kpi"><span class="kpi-label">Respuesta</span><strong>3.8s</strong><span class="kpi-delta">24/7 activo</span></div>
+              <div class="kpi"><span class="kpi-label">Ahorro</span><strong>64 hs</strong><span class="kpi-delta kpi-delta--accent">este mes</span></div>
+            </div>
+            <div class="step">
+              <div class="step-main">
+                <div><strong>Reportes automáticos sin planillas manuales</strong><span>Datos conectados directo desde ventas, soporte y caja.</span></div>
+              </div>
+              <svg class="icon icon-lg text-primary" aria-hidden="true"><use href="#i-chart"></use></svg>
+            </div>
+          </div>
+          </div>
+        </div>
+        <p class="preview-note">Vista ilustrativa de un flujo implementado. Los valores varían según cada operación.</p>
+      </div>
     </section>
 
     <section class="section loop-strip" aria-label="Servicios">
