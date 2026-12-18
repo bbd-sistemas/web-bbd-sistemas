@@ -339,58 +339,78 @@
       </div>
     </section>
 
-    <section id="nosotros" class="section reveal">
-      <p class="kicker">Nosotros</p>
-      <h2>Un equipo dev que convierte ideas en soluciones reales.</h2>
-      <div class="grid two">
-        <article class="card">
-          <h3>Qué hacemos</h3>
-          <p>
-            Diseñamos productos digitales orientados a resultados: desde un bot que responde y califica leads,
-            hasta plataformas internas que conectan ventas, administración y operaciones.
-          </p>
-        </article>
-        <article class="card">
-          <h3>Cómo trabajamos</h3>
-          <p>
-            Analizamos tu proceso, detectamos cuellos de botella y proponemos una solución simple, escalable y medible.
-            Construimos rápido, iteramos y te acompañamos en la implementación.
-          </p>
-        </article>
+    <section id="proceso" class="band-alt" aria-labelledby="proceso-title">
+      <div class="section about">
+        <div class="about-intro">
+          <p class="kicker">Nosotros</p>
+          <h2 id="proceso-title">Un equipo dev que convierte ideas en soluciones reales.</h2>
+          <p>Diseñamos productos digitales orientados a resultados: desde un bot que responde y califica leads, hasta plataformas internas que conectan ventas, administración y operaciones.</p>
+        </div>
+
+        <ol class="process">
+          <li class="card process-step">
+            <span class="icon-tile icon-tile--accent"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg></span>
+            <div>
+              <h3 class="title-lg">1. Analizamos tu proceso y cuellos de botella</h3>
+              <p>Mapeamos dónde se pierde tiempo o se caen ventas para proponer una solución simple, escalable y medible.</p>
+            </div>
+          </li>
+          <li class="card process-step">
+            <span class="icon-tile icon-tile--primary"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg></span>
+            <div>
+              <h3 class="title-lg">2. Construimos rápido e iteramos con vos</h3>
+              <p>Entregas funcionales en ciclos cortos para validar en operación real sin esperar meses para ver resultados.</p>
+            </div>
+          </li>
+          <li class="card process-step">
+            <span class="icon-tile icon-tile--success"><svg class="icon" aria-hidden="true"><use href="#i-rocket"></use></svg></span>
+            <div>
+              <h3 class="title-lg">3. Implementamos y te acompañamos</h3>
+              <p>Documentamos todo, capacitamos a tu equipo y dejamos métricas claras para que tengas control total.</p>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <section id="valores" class="section-dark reveal">
-      <div class="section">
-        <p class="kicker">Nuestros valores</p>
-        <h2>Tecnología con criterio de negocio.</h2>
-        <div class="grid three">
-          <article class="card value-card">
-            <h3>Impacto</h3>
-            <p>Priorizamos soluciones que mejoran indicadores de negocio, no solo codigo elegante.</p>
-          </article>
-          <article class="card value-card">
-            <h3>Claridad</h3>
-            <p>Comunicamos simple, documentamos bien y te damos control de lo que se implementa.</p>
-          </article>
-          <article class="card value-card">
-            <h3>Confiabilidad</h3>
-            <p>Construimos sistemas robustos, mantenibles y listos para escalar con tu operación.</p>
-          </article>
+    <section id="valores" class="section" aria-labelledby="valores-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Nuestros valores</p>
+          <h2 id="valores-title">Tecnología con criterio de negocio.</h2>
         </div>
       </div>
+
+      <div class="grid-3">
+        <article class="card card-stack">
+          <svg class="icon icon-lg text-tertiary" aria-hidden="true"><use href="#i-trend"></use></svg>
+          <h3>Impacto</h3>
+          <p>Priorizamos soluciones que mejoran indicadores de negocio, no solo código elegante.</p>
+        </article>
+        <article class="card card-stack">
+          <svg class="icon icon-lg text-primary" aria-hidden="true"><use href="#i-eye"></use></svg>
+          <h3>Claridad</h3>
+          <p>Comunicamos simple, documentamos bien y te damos control de lo que se implementa.</p>
+        </article>
+        <article class="card card-stack">
+          <svg class="icon icon-lg text-success" aria-hidden="true"><use href="#i-shield"></use></svg>
+          <h3>Confiabilidad</h3>
+          <p>Construimos sistemas robustos, mantenibles y listos para escalar con tu operación.</p>
+        </article>
+      </div>
     </section>
 
-    <section id="contacto" class="section reveal">
-      <p class="kicker">Contacto</p>
-      <h2>Escribinos por WhatsApp y te respondemos rápido.</h2>
-      <div class="contact-grid">
-        <article class="card contact-info">
-          <h3>Canal de contacto</h3>
-          <p>Hace click y te abrimos WhatsApp con un mensaje listo para enviar.</p>
-          <a class="btn btn-primary" href="https://wa.me/5492664965180?text=Hola.%20Me%20interesan%20sus%20servicios." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>Escribinos por WhatsApp</a>
-          <p class="hint">Se envía: "Hola. Me interesan sus servicios."</p>
-        </article>
+    <section id="contacto" class="section section-tight-top" aria-labelledby="contacto-title">
+      <div class="cta-banner">
+        <div class="cta-copy">
+          <p class="kicker kicker-accent">Canal directo · +54 9 2664 965180</p>
+          <h2 id="contacto-title">Escribinos por WhatsApp y te respondemos rápido.</h2>
+          <p class="lead">Hacé clic y te abrimos WhatsApp con un mensaje listo para contarnos qué proceso querés automatizar.</p>
+        </div>
+        <div class="cta-action">
+          <a class="btn btn-primary btn-lg" href="https://wa.me/5492664965180?text=Hola.%20Me%20interesan%20sus%20servicios." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>Escribinos por WhatsApp</a>
+          <p class="cta-hint">Mensaje listo: "Hola. Me interesan sus servicios."</p>
+        </div>
       </div>
     </section>
   </main>
@@ -398,21 +418,19 @@
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <a class="brand" href="#home" aria-label="Sistemas BBD - inicio">
-          <img class="brand-logo" src="img/LogoBBD.png" alt="Logo Sistemas BBD" />
+        <a class="brand" href="#inicio" aria-label="Sistemas BBD - inicio">
+          <img class="brand-logo" src="img/LogoBBD.png" alt="" width="36" height="36" />
           <span class="brand-text">Sistemas BBD</span>
         </a>
         <p class="footer-tagline">Sistemas y automatizaciones con IA para que tu empresa venda más y trabaje mejor.</p>
       </div>
-      <div class="footer-links">
-        <nav class="footer-nav" aria-label="Enlaces del footer">
-          <a href="#home">Home</a>
-          <a href="#nosotros">Nosotros</a>
-          <a href="#valores">Valores</a>
-          <a href="#contacto">Contacto</a>
-        </nav>
-        <a class="btn btn-primary" href="https://wa.me/5492664965180?text=Hola.%20Me%20interesan%20sus%20servicios." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>Escribinos por WhatsApp</a>
-      </div>
+      <nav class="footer-nav" aria-label="Enlaces del pie de página">
+        <a href="#inicio">Inicio</a>
+        <a href="#soluciones">Soluciones</a>
+        <a href="#proceso">Nosotros</a>
+        <a href="#valores">Valores</a>
+        <a href="#contacto" class="footer-nav-strong">Contacto</a>
+      </nav>
     </div>
     <div class="footer-bottom">
       <p>Sistemas BBD <span id="year"></span>. Todos los derechos reservados.</p>
