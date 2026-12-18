@@ -140,6 +140,27 @@ a {
   outline-offset: 2px;
 }
 
+.skip-link {
+  position: absolute;
+  top: var(--gutter-sm);
+  left: var(--gutter-sm);
+  z-index: 100;
+  padding: 8px 16px;
+  font-weight: 600;
+  color: var(--on-primary);
+  background: var(--primary);
+  border-radius: var(--radius);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+[tabindex="-1"]:focus {
+  outline: none;
+}
+
 /* 3. Layout
    ========================================================================== */
 .section {
@@ -1081,18 +1102,6 @@ a {
   border-top: 1px solid var(--outline-variant);
 }
 
-/* --- Legacy: scroll reveal, removed in the motion pass --- */
-.reveal {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.5s ease, transform 0.5s ease;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 /* 9. Responsive
    ========================================================================== */
 
@@ -1337,5 +1346,21 @@ a {
 
   .footer-nav {
     gap: 12px var(--gutter-lg);
+  }
+}
+
+/* 10. Motion preferences
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }
