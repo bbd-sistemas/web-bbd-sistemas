@@ -62,15 +62,36 @@ document.querySelectorAll('[role="tablist"]').forEach((tablist) => {
   });
 });
 
-// Duplicate marquee items once so CSS loop animation looks continuous.
-document.querySelectorAll(".marquee").forEach((track) => {
-  const items = Array.from(track.children);
-  items.forEach((item) => {
-    const clone = item.cloneNode(true);
-    clone.setAttribute("aria-hidden", "true");
-    track.appendChild(clone);
-  });
-});
+// Time-saved calculator: 22 working days/month, 60% of tasks automated.
+const tasksSlider = document.getElementById("tasksSlider");
+const minutesSlider = document.getElementById("minutesSlider");
+
+if (tasksSlider && minutesSlider) {
+  const WORKDAYS_PER_MONTH = 22;
+  const AUTOMATION_RATE = 0.6;
+  const HOURS_PER_WORKDAY = 8;
+  const decimal = new Intl.NumberFormat("es-AR", { maximumFractionDigits: 1 });
+
+  const tasksValue = document.getElementById("tasksValue");
+  const minutesValue = document.getElementById("minutesValue");
+  const hoursSaved = document.getElementById("hoursSaved");
+  const workdaysSaved = document.getElementById("workdaysSaved");
+
+  const updateCalc = () => {
+    const tasksPerDay = Number(tasksSlider.value);
+    const minutesPerTask = Number(minutesSlider.value);
+    const monthlyHours = Math.round((tasksPerDay * minutesPerTask * WORKDAYS_PER_MONTH * AUTOMATION_RATE) / 60);
+
+    tasksValue.textContent = `${tasksPerDay} / día`;
+    minutesValue.textContent = `${minutesPerTask} min`;
+    hoursSaved.textContent = `${monthlyHours} hs`;
+    workdaysSaved.textContent = `${decimal.format(monthlyHours / HOURS_PER_WORKDAY)} jornadas`;
+  };
+
+  tasksSlider.addEventListener("input", updateCalc);
+  minutesSlider.addEventListener("input", updateCalc);
+  updateCalc();
+}
 
 const revealItems = document.querySelectorAll(".reveal");
 const observer = new IntersectionObserver(

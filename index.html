@@ -204,20 +204,138 @@
       </div>
     </section>
 
-    <section class="section loop-strip" aria-label="Servicios">
-      <div class="marquee">
-        <span>Bots de WhatsApp para empresas</span>
-        <span>Sistemas de gestión a medida</span>
-        <span>Automatizaciones con IA</span>
-        <span>Integraciones con APIs y CRMs</span>
-        <span>Dashboards en tiempo real</span>
+    <section id="soluciones" class="band-alt" aria-labelledby="soluciones-title">
+      <div class="section">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Soluciones concretas</p>
+            <h2 id="soluciones-title">Qué construimos para tu operación</h2>
+          </div>
+          <p>Dejá atrás las tareas repetitivas. Cada sistema se diseña alrededor de tus ventas, soporte y administración.</p>
+        </div>
+
+        <div class="bento">
+          <article class="card card-stack bento-wide">
+            <div class="card-row">
+              <span class="icon-tile icon-tile--accent"><svg class="icon" aria-hidden="true"><use href="#i-forum"></use></svg></span>
+              <span class="badge badge-success">Ventas &amp; soporte 24/7</span>
+            </div>
+            <h3>Bots de WhatsApp para empresas</h3>
+            <p>Atención inmediata que responde preguntas reales, califica leads, agenda turnos y deriva al asesor correcto con todo el contexto.</p>
+            <div class="tags card-footer">
+              <span class="tag">Automatizamos ventas</span>
+              <span class="tag">Automatizamos soporte</span>
+            </div>
+          </article>
+
+          <article class="card card-stack bento-wide">
+            <div class="card-row">
+              <span class="icon-tile icon-tile--primary"><svg class="icon" aria-hidden="true"><use href="#i-chip"></use></svg></span>
+              <span class="badge caps">100% a medida</span>
+            </div>
+            <h3>Sistemas de gestión a medida</h3>
+            <p>Plataformas internas que conectan ventas, administración y operaciones en un solo lugar, sin depender de planillas frágiles.</p>
+            <div class="tags card-footer">
+              <span class="tag">Automatizamos operaciones</span>
+              <span class="tag">Control de permisos</span>
+            </div>
+          </article>
+
+          <article class="card card-stack">
+            <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg></span>
+            <h3 class="title-lg">Automatizaciones con IA</h3>
+            <p>Flujos inteligentes que leen comprobantes, redactan seguimientos y clasifican pedidos sin errores manuales.</p>
+          </article>
+
+          <article class="card card-stack">
+            <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-api"></use></svg></span>
+            <h3 class="title-lg">Integraciones con APIs y CRMs</h3>
+            <p>Conectamos tu CRM, facturación, WhatsApp y pasarelas de pago para que los datos fluyan solos.</p>
+          </article>
+
+          <article class="card card-stack">
+            <span class="icon-tile"><svg class="icon" aria-hidden="true"><use href="#i-bars"></use></svg></span>
+            <h3 class="title-lg">Dashboards en tiempo real</h3>
+            <p>Tableros claros para seguir ventas, tiempos de atención y reportes operativos al instante.</p>
+          </article>
+        </div>
       </div>
-      <div class="marquee marquee-2">
-        <span>Automatizamos ventas</span>
-        <span>Automatizamos soporte</span>
-        <span>Automatizamos operaciones</span>
-        <span>Automatizamos seguimientos</span>
-        <span>Automatizamos reportes</span>
+    </section>
+
+    <section id="ahorro" class="section" aria-labelledby="ahorro-title">
+      <div class="calc">
+        <div class="calc-inputs">
+          <div class="calc-intro">
+            <p class="kicker">Impacto estimado</p>
+            <h2 id="ahorro-title" class="headline-md">Calculá cuántas horas recupera tu equipo por mes</h2>
+            <p>Ajustá el volumen diario de consultas, cargas manuales o seguimientos para estimar el ahorro con automatización.</p>
+          </div>
+
+          <div class="field">
+            <div class="field-head">
+              <label for="tasksSlider">Tareas o consultas manuales por día</label>
+              <output id="tasksValue" class="field-value" for="tasksSlider">45 / día</output>
+            </div>
+            <input id="tasksSlider" type="range" min="10" max="200" step="5" value="45" />
+          </div>
+
+          <div class="field">
+            <div class="field-head">
+              <label for="minutesSlider">Tiempo promedio por tarea</label>
+              <output id="minutesValue" class="field-value" for="minutesSlider">6 min</output>
+            </div>
+            <input id="minutesSlider" type="range" min="2" max="15" step="1" value="6" />
+          </div>
+        </div>
+
+        <div class="calc-result">
+          <div aria-live="polite">
+            <p class="calc-label caps">Ahorro proyectado</p>
+            <p class="calc-hours"><output id="hoursSaved">59 hs</output> <span>/ mes recuperadas</span></p>
+            <p class="calc-days">Equivale a casi <strong id="workdaysSaved">7,4 jornadas</strong> laborales completas al mes para dedicar a ventas y estrategia.</p>
+          </div>
+          <a class="btn btn-cobalt" href="https://wa.me/5492664965180?text=Hola.%20Quiero%20evaluar%20la%20automatizaci%C3%B3n%20de%20mi%20proceso." target="_blank" rel="noopener noreferrer">Evaluar mi proceso por WhatsApp<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          <p class="calc-note">Estimación con 22 días hábiles y un 60% de las tareas automatizadas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="casos" class="section section-tight-top" aria-labelledby="casos-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Casos reales</p>
+          <h2 id="casos-title">Implementaciones activas en negocios locales</h2>
+        </div>
+        <p>Además de automatizaciones e IA, acompañamos a empresas en su presencia web, posicionamiento local y operación digital diaria.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card card-stack">
+          <div class="card-row">
+            <span class="badge badge-primary caps">Servicios locales</span>
+            <span class="badge badge-success">En producción</span>
+          </div>
+          <h3>Cochería — Presencia digital integral</h3>
+          <p>Implementamos su sitio web institucional, configuramos y optimizamos su perfil en Google Maps y pusimos en marcha sus redes sociales para facilitar el contacto inmediato de las familias.</p>
+          <div class="tags card-footer">
+            <span class="tag">Sitio web</span>
+            <span class="tag">Google Maps</span>
+            <span class="tag">Redes sociales</span>
+          </div>
+        </article>
+
+        <article class="card card-stack">
+          <div class="card-row">
+            <span class="badge badge-primary caps">Soporte continuo</span>
+            <span class="badge badge-success">Activo</span>
+          </div>
+          <h3>Cliente comercial — Redes y WordPress</h3>
+          <p>Administramos sus redes sociales de forma continua y realizamos el mantenimiento técnico de su sitio WordPress (actualizaciones, seguridad y rendimiento) sin interrupciones.</p>
+          <div class="tags card-footer">
+            <span class="tag">Gestión de redes</span>
+            <span class="tag">Mantenimiento WordPress</span>
+          </div>
+        </article>
       </div>
     </section>
 

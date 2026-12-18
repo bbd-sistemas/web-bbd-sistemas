@@ -738,44 +738,168 @@ a {
   color: var(--tertiary);
 }
 
-/* --- Legacy blocks, restyled with the new tokens until they are rebuilt --- */
-
-.loop-strip {
-  max-width: none;
-  overflow: hidden;
-  padding: var(--gutter-lg) 0;
+/* 7. Sections
+   ========================================================================== */
+.section-tight-top {
+  padding-top: 0;
 }
 
-.marquee {
-  display: flex;
-  gap: var(--gutter-md);
-  white-space: nowrap;
-  animation: scrollLeft 20s linear infinite;
-  margin-bottom: var(--gutter-md);
+.title-lg {
+  font-size: 18px;
+  line-height: 26px;
 }
 
-.marquee-2 {
-  animation-direction: reverse;
-  animation-duration: 24s;
+.headline-md {
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
 }
 
-.marquee span {
-  padding: 8px 16px;
-  border: 1px solid var(--outline-variant);
-  border-radius: var(--radius-full);
+.grid-2,
+.grid-3 {
+  display: grid;
+  gap: var(--gutter-lg);
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Soluciones: bento grid (2 wide cards + 3 regular) */
+.bento {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--gutter-lg);
+}
+
+.bento > * {
+  grid-column: span 2;
+}
+
+.bento > .bento-wide {
+  grid-column: span 3;
+}
+
+/* Calculadora de ahorro */
+.calc {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--gutter-xl);
+  align-items: center;
+  padding: 40px;
   background: var(--surface-lowest);
-  color: var(--primary);
-  font: 400 13px/18px var(--font-mono);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-lg);
 }
 
-@keyframes scrollLeft {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
+.calc-inputs {
+  grid-column: span 7;
+  display: grid;
+  gap: 20px;
 }
+
+.calc-intro {
+  display: grid;
+  gap: var(--gutter-sm);
+  margin-bottom: var(--gutter-xs);
+}
+
+.calc-intro > p:last-child {
+  color: var(--on-surface-variant);
+}
+
+.field {
+  display: grid;
+  gap: var(--gutter-sm);
+}
+
+.field-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gutter-md);
+}
+
+.field-head label {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+}
+
+.field-value {
+  flex-shrink: 0;
+  padding: 2px 10px;
+  font: 400 13px/18px var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--primary);
+  background: var(--primary-container);
+  border-radius: var(--radius-sm);
+}
+
+.field input[type="range"] {
+  width: 100%;
+  margin: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.calc-result {
+  grid-column: span 5;
+  display: grid;
+  gap: 20px;
+  padding: var(--gutter-lg);
+  background: var(--surface-low);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-md);
+}
+
+.calc-label {
+  font: 400 12px/16px var(--font-mono);
+  letter-spacing: 0.4px;
+  color: var(--on-surface-variant);
+}
+
+.calc-hours {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--gutter-sm);
+  margin-top: var(--gutter-xs);
+  color: var(--on-surface-variant);
+}
+
+.calc-hours output {
+  font: 700 56px/62px var(--font-headline);
+  letter-spacing: -1.1px;
+  font-variant-numeric: tabular-nums;
+  color: var(--on-surface);
+}
+
+.calc-days {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--on-surface-variant);
+}
+
+.calc-days strong {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--on-surface);
+}
+
+.calc-note {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--on-surface-variant);
+}
+
+/* --- Legacy blocks, restyled with the new tokens until they are rebuilt --- */
 
 .grid {
   display: grid;
@@ -965,7 +1089,22 @@ a {
   }
 
   .hero-copy,
-  .hero-preview {
+  .hero-preview,
+  .calc-inputs,
+  .calc-result {
+    grid-column: 1 / -1;
+  }
+
+  .bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bento > *,
+  .bento > .bento-wide {
+    grid-column: span 1;
+  }
+
+  .bento > :last-child {
     grid-column: 1 / -1;
   }
 
