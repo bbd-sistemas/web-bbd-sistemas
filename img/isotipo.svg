@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <title>Sistemas BBD</title>
+  <rect x="6" y="6" width="16" height="16" rx="4" fill="#0037B0"/>
+  <rect x="26" y="6" width="16" height="16" rx="8" fill="#FF5A1F"/>
+  <rect x="6" y="26" width="16" height="16" rx="4" fill="#0037B0"/>
+  <path d="M22 34H30C36.6274 34 42 28.6274 42 22" stroke="#0037B0" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="34" cy="34" r="5" fill="#0037B0"/>
+</svg>
